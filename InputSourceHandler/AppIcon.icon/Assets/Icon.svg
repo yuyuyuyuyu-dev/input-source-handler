@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Input Source Handler">
+  <g transform="translate(122 242) scale(30)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.25" y="2.25" width="10.5" height="13.5" rx="3" stroke-width="1.5"/>
+    <rect x="14.25" y="2.25" width="10.5" height="13.5" rx="3" stroke-width="1.5"/>
+    <path stroke-width="1.4" d="M4.35 12.2 L6.5 5.8 L8.65 12.2 M5.05 10.2 L7.95 10.2"/>
+    <path transform="translate(15.75 5.25) scale(0.075)" stroke-width="18" d="M16 28 Q44 32 74 24 M42 8 Q38 50 52 92 M66 44 C62 66 44 86 30 82 C14 77 20 56 44 52 C70 48 90 58 86 74 C83 86 72 92 60 94"/>
+  </g>
+</svg>
