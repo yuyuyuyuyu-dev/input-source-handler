@@ -39,7 +39,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         panel.contentViewController = NSHostingController(rootView: ContentView(viewModel: viewModel))
 
         let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        statusItem.button?.image = NSImage(systemSymbolName: "keyboard", accessibilityDescription: "InputSourceHandler")
+        let icon = NSImage(resource: .menuBarIcon)
+        icon.accessibilityDescription = "InputSourceHandler"
+        statusItem.button?.image = icon
         statusItem.button?.target = self
         statusItem.button?.action = #selector(statusItemClicked)
         statusItem.button?.sendAction(on: [.leftMouseUp, .rightMouseUp])
